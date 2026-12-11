@@ -1,0 +1,32 @@
+C:\Users\Admin\AppData\Local\Programs\Python\Python313\Lib\site-packages\pytest_asyncio\plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+============================= test session starts =============================
+platform win32 -- Python 3.13.7, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Admin\AppData\Local\Programs\Python\Python313\python.exe
+cachedir: .pytest_cache
+rootdir: C:\codered-platform\backend
+plugins: anyio-4.16.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 17 items
+
+tests/test_analyzer.py::TestFileAnalyzer::test_extracts_imports PASSED   [  5%]
+tests/test_analyzer.py::TestFileAnalyzer::test_extracts_functions PASSED [ 11%]
+tests/test_analyzer.py::TestFileAnalyzer::test_function_call_extraction PASSED [ 17%]
+tests/test_analyzer.py::TestFileAnalyzer::test_extracts_params PASSED    [ 23%]
+tests/test_analyzer.py::TestFileAnalyzer::test_class_extraction PASSED   [ 29%]
+tests/test_analyzer.py::TestFileAnalyzer::test_handles_syntax_error PASSED [ 35%]
+tests/test_analyzer.py::TestRepositoryAnalyzer::test_full_analysis PASSED [ 41%]
+tests/test_analyzer.py::TestRepositoryAnalyzer::test_cross_file_calls PASSED [ 47%]
+tests/test_analyzer.py::TestRepositoryAnalyzer::test_import_edges PASSED [ 52%]
+tests/test_analyzer.py::TestRepositoryAnalyzer::test_contains_edges PASSED [ 58%]
+tests/test_analyzer.py::TestGraphService::test_build_graph PASSED        [ 64%]
+tests/test_analyzer.py::TestGraphService::test_get_dependencies PASSED   [ 70%]
+tests/test_analyzer.py::TestGraphService::test_compute_impact PASSED     [ 76%]
+tests/test_analyzer.py::TestGraphService::test_impact_chain PASSED       [ 82%]
+tests/test_analyzer.py::TestZipHandler::test_valid_zip PASSED            [ 88%]
+tests/test_analyzer.py::TestZipHandler::test_invalid_zip PASSED          [ 94%]
+tests/test_analyzer.py::TestZipHandler::test_path_traversal_blocked PASSED [100%]
+
+============================= 17 passed in 0.72s ==============================
+Exit code: 0 

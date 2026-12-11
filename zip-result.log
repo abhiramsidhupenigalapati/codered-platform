@@ -1,0 +1,10 @@
+Created: C:\codered-platform\ecommerce-project.zip
+Files included:
+  auth.py
+  database.py
+  inventory.py
+  main.py
+  notifications.py
+  orders.py
+  payments.py
+  session.py

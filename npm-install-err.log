@@ -1,0 +1,17 @@
+npm warn cleanup Failed to remove some directories [
+npm warn cleanup   [
+npm warn cleanup     '\\\\?\\C:\\codered-platform\\frontend\\node_modules\\lucide-react',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\codered-platform\frontend\node_modules\lucide-react\dist\esm\icons'] {
+npm warn cleanup       errno: -4051,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: 'C:\\codered-platform\\frontend\\node_modules\\lucide-react\\dist\\esm\\icons'
+npm warn cleanup     }
+npm warn cleanup   ]
+npm warn cleanup ]
+npm error code ENOTEMPTY
+npm error syscall rmdir
+npm error path C:\codered-platform\frontend\node_modules\lucide-react\dist\esm\icons
+npm error errno -4051
+npm error ENOTEMPTY: directory not empty, rmdir 'C:\codered-platform\frontend\node_modules\lucide-react\dist\esm\icons'
+npm error A complete log of this run can be found in: C:\Users\Admin\AppData\Local\npm-cache\_logs\2026-12-11T09_58_57_579Z-debug-0.log
