@@ -8,9 +8,8 @@ import type {
   AnalysisStats,
   FileTreeNode,
 } from '../types'
-
 const api = axios.create({
-  baseURL: 'http://localhost:8001',
+  baseURL: 'https://codered-backend-xl36.onrender.com',
   timeout: 60000,
 })
 
