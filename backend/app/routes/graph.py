@@ -54,7 +54,7 @@ async def get_graph(project_id: int, db: AsyncSession = Depends(get_db)):
     return GraphResponse(nodes=graph_nodes, edges=graph_edges)
 
 
-@router.get("/{project_id}/nodes/{node_id:path}", response_model=NodeDetail)
+@router.get("/{project_id}/nodes/{node_id}", response_model=NodeDetail)
 async def get_node(project_id: int, node_id: str, db: AsyncSession = Depends(get_db)):
     result = await db.execute(
         select(Node).where(Node.project_id == project_id, Node.node_id == node_id)
