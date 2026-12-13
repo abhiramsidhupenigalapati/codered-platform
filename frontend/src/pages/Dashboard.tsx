@@ -67,7 +67,7 @@ export default function Dashboard() {
           <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
             <Code2 size={18} className="text-white" />
           </div>
-          <span className="font-bold text-lg tracking-tight">CODERED<span className="text-primary">'26</span></span>
+          <span className="font-bold text-lg tracking-tight">SYNTARA</span>
         </div>
         <div className="flex gap-3">
           <button
