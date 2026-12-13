@@ -55,7 +55,7 @@ export default function UploadPage() {
           <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
             <Code2 size={15} className="text-white" />
           </div>
-          <span className="font-bold tracking-tight">CODERED<span className="text-primary">'26</span></span>
+          <span className="font-bold tracking-tight">SYNTARA</span>
         </div>
       </header>
 
