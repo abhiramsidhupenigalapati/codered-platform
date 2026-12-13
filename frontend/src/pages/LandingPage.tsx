@@ -208,7 +208,11 @@ export default function LandingPage() {
 
         </div>
       </section>
-
+<div className="inline-flex items-center gap-2 px-5 py-2 rounded-full border border-purple-400/30 bg-purple-400/10 text-[#A78BFA] text-sm mb-8 backdrop-blur-xl"
+  style={{ textShadow: '0 0 15px rgba(167,139,250,0.65)' }}>
+  <span className="w-2 h-2 rounded-full bg-[#A78BFA] animate-pulse" />
+  Decode Complexity. Discover Clarity.
+</div>
       {/* Footer */}
       <footer className="border-t border-cyan-400/10 py-8 text-center text-slate-500 text-sm">
         © 2026 SYNTARA. AI-Powered Code Intelligence.
