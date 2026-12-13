@@ -41,7 +41,7 @@ export default function TopNav({ project, onBack, onHighlight, graphData }: Prop
         <div className="w-6 h-6 rounded-md bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
           <Code2 size={13} className="text-white" />
         </div>
-        <span className="font-bold text-sm tracking-tight">CODERED<span className="text-primary">'26</span></span>
+        <span className="font-bold text-sm tracking-tight">SYNTARA</span>
       </div>
       <div className="h-4 w-px bg-white/10" />
       <div className="flex items-center gap-2">
