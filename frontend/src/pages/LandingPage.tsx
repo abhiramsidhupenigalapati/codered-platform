@@ -14,7 +14,7 @@ import {
   ChevronRight,
 } from "lucide-react";
 
-import NetworkBackground from "../components/NetworkBackground";
+import NetworkBackground from "../components/networkbackground";
 
 const features = [
   {
